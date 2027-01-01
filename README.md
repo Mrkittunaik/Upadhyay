@@ -1,3 +1,13 @@
+<img src="docs/cover.jpg" width="100%" alt="Upaadhyay: Faculty recruitment platform">
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-CA8A04?style=for-the-badge&logo=javascript&logoColor=white)
+
+<img src="docs/screen.jpg" width="100%" alt="Another screen of Upaadhyay">
+
+---
+
 # Upadyay — Faculty Recruitment Platform (Demo)
 
 This is a front-end-only demo (no backend/database). All data — faculty
